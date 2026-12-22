@@ -1,0 +1,11 @@
+.env*
+!.env.example
+.venv*/
+.uv/
+__pycache__/
+*.pyc
+*.log
+*.json
+backups/
+.run.lock
+.ruff_cache/
